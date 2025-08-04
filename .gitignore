@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# SQLite DB
+db.sqlite3
+
+# VS Code settings
+.vscode/
+
+# Virtual environments
+env/
+venv/
+
+# Django static and migration files
+*.log
+*.migrations/
+staticfiles/
+
+# Git folder (if you accidentally added .git before)
+.git/
